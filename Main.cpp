@@ -31,6 +31,7 @@ struct GridCell {
 void DrawCell(GridCell cell, int column, int row){
     DrawRectangle(column * CELL_SIZE, row * CELL_SIZE, CELL_SIZE, CELL_SIZE, WHITE);
     DrawText(TextFormat("%d", cell.array_of_circles.size()), column * CELL_SIZE,  row * CELL_SIZE, 20, BLACK);
+    DrawText(TextFormat("%d, %d", column, row), column * CELL_SIZE + (CELL_SIZE - 40),  row * CELL_SIZE + (CELL_SIZE - 20), 16, GRAY);
     DrawRectangleLines(column * CELL_SIZE, row * CELL_SIZE, CELL_SIZE, CELL_SIZE, BLACK);
 }
 
